@@ -43,11 +43,6 @@ Search terms selected via the YaneuraOu Stockfish search audit by yaneurao (77a2
 
 | engine | form | origin | author |
 |---|---|---|---|
-| Stoat | TT-beta cut | PR #140, 01519f1a45 (2025-08-28) | 87flowers |
-| Stoat | complexity-scaled correction bonus | PR #160, 509a7c3885; PR #114, 693934cd4b | KazApps; xu-shawn |
-| Stoat | key-difference continuation correction | PRs #212, #213 (2026-07) | KazApps |
-| Stoat | drop LMR; losing-node quiet skip | read at a20cb5f95f | - |
-| Stoat | prior art: hand and major-piece correction keys | PR #154, 6544cb7967; PR #155, 278bd92f22 | 87flowers |
 | Caissa | material correction history (hand correction) | 403c8ad4 (2023-10-26) | Michał Witanowski |
 | Caissa | corrected eval re-read | ac9cfea488 (2026-11-10) | Michał Witanowski |
 | Sirius | major-piece correction history | 3099cdef (2024-09-08) | mcthouacbb |
@@ -68,6 +63,11 @@ Search terms selected via the YaneuraOu Stockfish search audit by yaneurao (77a2
 
 | origin | use | licence |
 |---|---|---|
+| Stoat | TT-beta cut | PR #140, 01519f1a45 (2025-08-28) | 87flowers |
+| Stoat | complexity-scaled correction bonus | PR #160, 509a7c3885; PR #114, 693934cd4b | KazApps; xu-shawn |
+| Stoat | key-difference continuation correction | PRs #212, #213 (2026-07) | KazApps |
+| Stoat | drop LMR; losing-node quiet skip | read at a20cb5f95f | - |
+| Stoat | prior art: hand and major-piece correction keys | PR #154, 6544cb7967; PR #155, 278bd92f22 | 87flowers |
 | tatara, SH11235 (#306 30bdfe525a, #311 b704ba8e9a) | threat feature tables; NNUE trainer | MIT (notice in cyf_gp8_threat.h) |
 | rshogi, SH11235 | net format; FT transform fused into first layer (PR #1147, 322e256044, 2026-09-29) | GPL-3.0 |
 | rshogi/attic, SH11235 | after: scalar-reference tests of the SIMD eval path (tests/test_eval_reference.cpp); no code copied | - |
