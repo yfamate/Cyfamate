@@ -6,7 +6,7 @@ State 2026-11-17. Per-site credit: `// Credit:` lines in the source. Forms marke
 
 | part | origin | licence |
 |---|---|---|
-| engine base | YaneuraOu V9.80 (d47c9bf), yaneurao (Motohiro Isozaki), https://github.com/yaneurao/YaneuraOu | GPL-3.0 |
+| engine base | YaneuraOu V9.80 (d47c9bf), yaneurao, https://github.com/yaneurao/YaneuraOu | GPL-3.0 |
 | search, move ordering, histories, TT, time management, threads, NNUE structure | Stockfish developers (through YaneuraOu), https://github.com/official-stockfish/Stockfish | GPL-3.0 |
 | names in inherited YaneuraOu code | Apery, Bonanza, Ponanza, elmo, Qugiy (WCSC31 appeal), NineDayFever, MurmurHash64A (Austin Appleby), incbin, lichess stockfish.wasm, Stockfish WDL_model, Stockfish Finny tables | via YaneuraOu |
 | df-pn mate routine (cyf_mate_dfpn.h) | YaneuraOu mate/mate_dfpn.hpp | GPL-3.0 |
@@ -43,13 +43,13 @@ Search terms selected via the YaneuraOu Stockfish search audit by yaneurao (77a2
 
 | engine | form | origin | author |
 |---|---|---|---|
-| Stoat (Ciekce and contributors) | TT-beta cut | PR #140, 01519f1a45 (2025-08-28) | 87flowers |
+| Stoat | TT-beta cut | PR #140, 01519f1a45 (2025-08-28) | 87flowers |
 | Stoat | complexity-scaled correction bonus | PR #160, 509a7c3885; PR #114, 693934cd4b | KazApps; xu-shawn |
 | Stoat | key-difference continuation correction | PRs #212, #213 (2026-07) | KazApps |
 | Stoat | drop LMR; losing-node quiet skip | read at a20cb5f95f | - |
 | Stoat | prior art: hand and major-piece correction keys | PR #154, 6544cb7967; PR #155, 278bd92f22 | 87flowers |
-| Caissa | material correction history (hand correction) | 403c8ad4 (2023-10-26) | Michal Witanowski |
-| Caissa | corrected eval re-read | ac9cfea488 (2026-11-10) | Michal Witanowski |
+| Caissa | material correction history (hand correction) | 403c8ad4 (2023-10-26) | Michał Witanowski |
+| Caissa | corrected eval re-read | ac9cfea488 (2026-11-10) | Michał Witanowski |
 | Sirius | major-piece correction history | 3099cdef (2024-09-08) | mcthouacbb |
 | Sirius | continuation correction plies 3 .. 7; RFP history divisor | read at 0aab371e4d | mcthouacbb |
 | Berserk; Ethereal | threat-indexed butterfly history | PR #304, c6881cd985 (2021-12-09); 341c43f0bf (2022-05-21) | Jay Honnold; Andrew Grant |
